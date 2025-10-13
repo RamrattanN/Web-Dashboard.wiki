@@ -1,18 +1,14 @@
 # Release Process
 
-Simple and traceable.  
-
-1. Update `CHANGELOG.md` in the repository root.  
-2. Bump the version string in the comment header inside `index.html`.  
-3. Commit with a message like `Release v1.2.2`.  
-4. Tag the commit `v1.2.2` and push the tag.  
-5. Attach a zip of `index.html` to the GitHub release if desired.  
-
-Example commands:
-```bash
-git add index.html CHANGELOG.md
-git commit -m "Release v1.2.2"
-git tag -a v1.2.2 -m "Release v1.2.2"
-git push
-git push origin v1.2.2
-```
+## Baseline steps (since v1.4.7)
+1. Copy `index.html` to the repo.
+2. Commit and tag.
+   ```powershell
+   git add index.html
+   git commit -m "Baseline. WebDashboard v1.4.7"
+   git tag -a baseline-v1.4.7 -m "Baseline v1.4.7"
+   git push
+   git push origin baseline-v1.4.7
+   ```
+3. Create a GitHub Release with the zip attached.
+4. Update Home and CHANGELOG in the code repo.  Publish the wiki changes with `git push` from the `.wiki` repo.

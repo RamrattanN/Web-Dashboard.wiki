@@ -2,17 +2,25 @@
 set -euo pipefail
 
 REPO="${1:-RamrattanN/Web-Dashboard}"
+WIKI_URL="https://github.com/${REPO}.wiki.git"
+WIKI_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )"/.. && pwd )"
 
-HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-WIKI_SOURCE="$(cd "$HERE/../wiki" && pwd)"
+echo "Wiki dir: $WIKI_DIR"
+echo "Remote:  $WIKI_URL"
 
-TMP="$(mktemp -d)"
-git clone "https://github.com/${REPO}.wiki.git" "$TMP/wiki"
+cd "$WIKI_DIR"
 
-cp -R "${WIKI_SOURCE}/." "$TMP/wiki/"
-cd "$TMP/wiki"
+git init >/dev/null 2>&1 || true
+git remote remove origin >/dev/null 2>&1 || true
+git remote add origin "$WIKI_URL"
+
+if [ -d "./wiki" ]; then
+  git rm -r --cached ./wiki || true
+  rm -rf ./wiki
+fi
+
 git add .
-git commit -m "Publish wiki pages" || true
-git push
+git commit -m "Update wiki on $(date -Iseconds)" || true
 
-echo "Wiki published to https://github.com/${REPO}/wiki"
+git pull --rebase origin master || true
+git push -u origin master

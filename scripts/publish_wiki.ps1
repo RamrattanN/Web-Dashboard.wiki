@@ -4,23 +4,35 @@ param(
 
 $ErrorActionPreference = "Stop"
 
-# Paths
-$Here = Split-Path -Parent $MyInvocation.MyCommand.Path
-$WikiSource = Join-Path $Here "..\wiki"
+# Use process scoped policy so the script can run without changing machine policy
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass -Force
 
-# Clone wiki repo to temp
-$Temp = New-Item -ItemType Directory -Path ([System.IO.Path]::Combine([System.IO.Path]::GetTempPath(), "wd-wiki-" + [System.Guid]::NewGuid().ToString())) -Force
-$WikiClone = Join-Path $Temp "wiki"
-git clone ("https://github.com/{0}.wiki.git" -f $Repo) $WikiClone
+$wikiUrl = "https://github.com/$Repo.wiki.git"
+$wikiDir = (Resolve-Path "$PSScriptRoot/..").Path
 
-# Copy pages
-Copy-Item -Path (Join-Path $WikiSource "*") -Destination $WikiClone -Recurse -Force
+Write-Host "Wiki dir: $wikiDir"
+Write-Host "Remote:  $wikiUrl"
 
-# Commit and push
-Push-Location $WikiClone
-git add .
-git commit -m "Publish wiki pages"
-git push
-Pop-Location
+Push-Location $wikiDir
+try {
+  if (-not (Test-Path ".git")) { git init }
 
-Write-Host "Wiki published to https://github.com/$Repo/wiki"
+  git remote remove origin 2>$null
+  git remote add origin $wikiUrl
+
+  # Make sure files live at repo root
+  if (Test-Path ".\wiki") {
+    git rm -r --cached .\wiki 2>$null
+    Remove-Item -Recurse -Force .\wiki
+  }
+
+  git add .
+  git commit -m "Update wiki on $(Get-Date -Format s)" 2>$null
+
+  git pull --rebase origin master
+
+  git push -u origin master
+}
+finally {
+  Pop-Location
+}

@@ -1,10 +1,5 @@
 # Wallpaper
 
-Choose one of the following in Settings.  
+Modes.  Static URL, Local upload, Unsplash keyword daily, Solid color.
 
-- Static image URL.  Use any reachable image link.  
-- Local upload.  Stores the image as a data URL in settings.  
-- Unsplash keyword daily.  Uses an Unsplash source that varies by day.  Enter a keyword like mountains or cityscape.  
-- Solid color.  Choose a color value.  
-
-A subtle vignette tint helps foreground legibility.  
+Unsplash keyword daily uses `https://source.unsplash.com/1600x900/?<keyword>` and rotates once per day.

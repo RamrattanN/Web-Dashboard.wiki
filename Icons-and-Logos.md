@@ -1,14 +1,10 @@
 # Icons and Logos
 
-The dashboard tries to load a high quality icon for each URL.  
+The app tries to fetch a square icon for each domain.
 
-Resolution order for each site:
-1. On site files like `/favicon.ico`, `/favicon-32x32.png`, `/favicon-96x96.png`, and Apple touch icons.  
-2. Public services like Google s2 favicons, DuckDuckGo ip3, Clearbit Logo, FaviconKit, and icon.horse.  
+Priority
+1. Real favicon via the browser.
+2. `https://www.google.com/s2/favicons` as a fallback.
+3. A generated monogram with a neutral background if neither is available.
 
-Caching:
-- Resolved icons are cached in localStorage under `startpage.iconcache.v1`.  
-- Use the tile menu action **Refresh icon** to clear and re-resolve for that site.  
-- You can also provide a custom icon URL in the Add or Edit dialog.  
-
-If no icon works the tile shows a monogram letter.  
+You can paste a direct image URL in the tile editor to override any logo.

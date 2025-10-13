@@ -1,16 +1,12 @@
 # Tiles and Drag and Drop
 
-## Creating and editing
-- Click **Add link**.  Paste a URL.  Title and description are optional.  Group is optional.  
-- Hover any tile and use the ⋮ button to edit or remove.  You can also right click a tile for the same actions.  
+## Reordering model in 1.4.x
+- 1.4.0 switched to a DOM driven reorder.  On drop, the visual grid order is read and persisted.
+- 1.4.1 introduced midpoint swap targeting.  The placeholder advances when your pointer crosses a neighbor tile’s center.
+- 1.4.5 is the stability baseline for drag.  1.4.7 keeps the same logic.
 
-## Reordering
-- Press and move a few pixels to start dragging.  A ghost follows your cursor.  A placeholder marks the drop slot.  
-- Cross rows freely.  The algorithm chooses the nearest slot by row then by column.  
-- If **Lock layout** is set to Yes, dragging is disabled.  Toggle it in Settings.  
-
-## Opening
-- Single click opens the tile in a new tab.  The context menu also has open in new tab.  
-
-## Groups
-- Add an optional Group name when creating or editing a tile.  Click group pills to filter.  Click the active pill again to clear the filter.  
+### Quick verification
+1. Drag tile 1 over tile 2.  It lands in slot 2.
+2. Drag tile 1 over tile 3.  It lands in slot 3.
+3. Drag left and right across multiple columns.  The placeholder hops at each center.
+4. A short tap without moving opens the URL.  Any drag does not open a URL.

@@ -1,1 +1,1 @@
-© Nilesh Ramrattan.  Solution concept and implementation assisted by ChatGPT (OpenAI).  
+_Nilesh Ramrattan_  •  Solution assisted by ChatGPT (OpenAI)

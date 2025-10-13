@@ -1,24 +1,12 @@
-**Home**  
-- [[Home]]
-
-**Getting started**  
-- [[Getting-Started]]  
-- [[Import-Export]]  
-
-**Using tiles**  
-- [[Tiles-and-Drag-and-Drop]]  
-- [[Icons-and-Logos]]  
-
-**Search**  
-- [[Search-Bars]]  
-
-**Look and feel**  
-- [[Wallpaper]]  
-- [[Settings]]  
-- [[Keyboard-Shortcuts]]  
-
-**Project**  
-- [[Release-Process]]  
-- [[Roadmap]]  
-- [[Troubleshooting]]  
-- [[FAQ]]  
+* [Home](Home)
+* [Settings](Settings)
+* [Tiles and Drag and Drop](Tiles-and-Drag-and-Drop)
+* [Import and Export](Import-Export)
+* [Icons and Logos](Icons-and-Logos)
+* [Keyboard Shortcuts](Keyboard-Shortcuts)
+* [Search Bars](Search-Bars)
+* [Wallpaper](Wallpaper)
+* [Troubleshooting](Troubleshooting)
+* [Release Process](Release-Process)
+* [Roadmap](Roadmap)
+* [Baselines](Baselines)

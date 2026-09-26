@@ -1,11 +1,11 @@
 # WebDashboard
 
-A fast, private, single file start page for your browser.  Save and organize dozens of sites, search from multiple engines, and personalize the look without installing anything.  Everything runs on your machine.  Nothing is sent to a server unless you choose to open a site or use a search provider.
+A single-file start page for your browser.  Save and organize sites, search with multiple providers, and personalize the layout.  Links and settings are stored in your browser.  The page also loads Google Fonts and may request favicons from saved sites and third-party icon services.  Search, wallpaper, and custom image choices can make additional network requests.
 
 **Current baseline:** `v1.4.7`  
 **Baseline tag:** `baseline-v1.4.7`  
 **Author:** Nilesh Ramrattan  
-**Solution concept and implementation assisted by ChatGPT (OpenAI)`
+**Solution concept and implementation assisted by ChatGPT (OpenAI)**
 
 ## Why this exists
 
@@ -13,7 +13,7 @@ The default new tab grid in most browsers is fixed and small.  That is limiting 
 
 ## Quick start
 
-1. Download the latest release zip and extract it.  
+1. Download [`index.html`](https://github.com/RamrattanN/Web-Dashboard/blob/main/index.html) from the repository.  No GitHub Release ZIP has been published.  
 2. Open `index.html` in your browser.  
 3. Click **Add link** to create your first tiles.  
 4. Optional.  Set this file as your browser startup or home page.
@@ -59,11 +59,11 @@ Choose one of four modes in Settings.  Static image URL, local upload stored as 
 
 - All data is stored in `localStorage` under three keys for links, settings, and icon cache.  
 - Use **Export** to save a JSON backup.  Use **Import** to restore.  
-- No analytics.  No network calls except opening your links, fetching icons, or Unsplash if you enable it.
+- No built-in analytics.  On load, the page requests Google Fonts.  Favicons may be requested from the linked site or third-party icon services, which can receive the domain name.  Search submissions, external wallpapers, custom image URLs, and opening links make further requests.
 
 ## Troubleshooting
 
-- Tiles vanished or buttons stopped working.  Replace `index.html` with a known good release and hard refresh with `Ctrl+F5`.  
+- Tiles vanished or buttons stopped working.  Replace `index.html` with the [repository baseline file](https://github.com/RamrattanN/Web-Dashboard/blob/main/index.html) and hard refresh with `Ctrl+F5`.  
 - A tile opens when I try to drag it.  The page treats tiny motions as a tap.  Any real drag will not open.  
 - Version label missing in Settings.  Hard refresh the page and make sure you are on the current baseline.
 

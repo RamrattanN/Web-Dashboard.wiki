@@ -1,14 +1,11 @@
 # Release Process
 
-## Baseline steps (since v1.4.7)
-1. Copy `index.html` to the repo.
-2. Commit and tag.
-   ```powershell
-   git add index.html
-   git commit -m "Baseline. WebDashboard v1.4.7"
-   git tag -a baseline-v1.4.7 -m "Baseline v1.4.7"
-   git push
-   git push origin baseline-v1.4.7
-   ```
-3. Create a GitHub Release with the zip attached.
-4. Update Home and CHANGELOG in the code repo.  Publish the wiki changes with `git push` from the `.wiki` repo.
+The repository contains a v1.4.7 baseline, but no GitHub Release ZIP has been published. Download [`index.html`](https://github.com/RamrattanN/Web-Dashboard/blob/main/index.html) directly until a release is published.
+
+## Publishing a future release
+1. Update `index.html`, README and CHANGELOG on a branch.
+2. Open a pull request to the protected `main` branch, complete review and required checks, then merge it.
+3. Tag the merged commit and publish a GitHub Release with any intended downloadable artifact.
+4. Update Wiki download and version instructions to point to the published artifact.
+
+The `baseline-v1.4.7` tag, if present, records a repository baseline. A tag by itself does not create a GitHub Release or a downloadable ZIP attachment.

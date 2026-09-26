@@ -6,7 +6,7 @@ From v1.4.7 the app version is shown in two places inside the Settings dialog.
 - Top right of the dialog header.
 - Bottom left next to the Close and Save buttons.
 
-If you do not see the version, hard refresh the page.  If you still do not see it, you may have an older `index.html`.  Replace it with the build from the latest release and reload.
+If you do not see the version, hard refresh the page.  If you still do not see it, you may have an older `index.html`.  Replace it with the current [`index.html`](https://github.com/RamrattanN/Web-Dashboard/blob/main/index.html) from the repository and reload. No GitHub Release has been published.
 
 ## Fields
 - Columns per row.  Maximum number of columns.

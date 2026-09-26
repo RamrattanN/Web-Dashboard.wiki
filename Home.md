@@ -18,7 +18,7 @@ The default new tab grid in most browsers is fixed and small.  That is limiting 
 3. Click **Add link** to create your first tiles.  
 4. Optional.  Set this file as your browser startup or home page.
 
-Tested on Chrome 141 and current Edge.  Core features also work in Safari and Firefox.
+Open the page in a current browser.  Check browser-specific features such as microphone and image search before relying on them.
 
 ## Key features
 
@@ -29,7 +29,7 @@ Tested on Chrome 141 and current Edge.  Core features also work in Safari and Fi
 - Reliable icon fetching with graceful fallbacks.  
 - Wallpaper modes.  Static URL, local upload, Unsplash keyword daily, solid color.  
 - Private by design using `localStorage`, plus export and import.  
-- No build step, no dependencies, no frameworks.
+- No build step or package installation.  Some fonts and icons load from external services.
 
 ## Everyday use
 

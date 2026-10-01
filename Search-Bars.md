@@ -1,3 +1,9 @@
 # Search Bars
 
-Four providers are available by default.  Google, Bing, DuckDuckGo, and Perplexity.  Mic and image buttons appear when the browser exposes those capabilities.  Press Enter to submit.
+Google, Bing, DuckDuckGo and Perplexity remain current providers.  Type a query and press Enter.
+
+Voice input depends on browser speech support and permission.  Image actions are provider-specific; unsupported controls are disabled.  AI actions use Perplexity.
+
+Duck.ai is deferred after the owner's !ai test opened ordinary search results without preserving the prompt.
+
+Searches contact providers.  Browser-specific microphone/image actions require separate verification.

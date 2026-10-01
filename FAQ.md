@@ -1,13 +1,21 @@
 # FAQ
 
-**Is any data sent to a server**  
-No.  The app runs fully local.  Only the search bars submit to the chosen engine when you press Enter.  
+**Does data leave the computer?**
 
-**How do I move my setup to another machine**  
-Use Export on the old machine.  Open the file on the new machine, then Import.  You can also copy `index.html` itself.  
+Saved links/settings stay in browser storage, with no built-in analytics.  Favicon services may receive saved-site domains.  Searches, remote wallpaper, custom icons and opening links contact providers.  The refresh uses system fonts rather than Google Fonts.
 
-**Can I sync across browsers**  
-Not automatically.  Use Export and Import.  A private file in Dropbox works well for backups.  
+**How do I move or sync my setup?**
 
-**Can I change fonts**  
-Not yet through the UI.  You can adjust the font stack in the `<style>` block if needed.  
+Export JSON, copy the backup and Import at the destination.  Import replaces destination links.  Copying index.html alone does not transfer data.  Automatic sync is not implemented.
+
+**Can I choose the backup filename and folder?**
+
+Current Export creates a download governed by browser settings.  A dashboard Save As picker is in Backlog.
+
+**Where are Duck.ai and recent activity?**
+
+Deferred.  DuckDuckGo remains.  Chrome history integration is planned through an optional extension; a standalone dashboard cannot directly read Chrome history.
+
+**Is the visual refresh accepted?**
+
+Implemented on recovery; owner visual acceptance pending.  See [Baselines](Baselines).

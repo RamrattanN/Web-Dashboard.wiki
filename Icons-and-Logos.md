@@ -1,10 +1,7 @@
 # Icons and Logos
 
-The app tries to fetch a square icon for each domain.
+The refresh embeds the approved Ramrattan shield and uses outline SVG controls.  Site icons retain their colours; the tile editor accepts a custom image URL.
 
-Priority
-1. Real favicon via the browser.
-2. `https://www.google.com/s2/favicons` as a fallback.
-3. A generated monogram with a neutral background if neither is available.
+Automatic icons use Google favicon, DuckDuckGo icon, Clearbit, FaviconKit and Icon Horse services.  Availability is not guaranteed; letter monograms provide fallback.  Requests can disclose the saved site's domain.
 
-You can paste a direct image URL in the tile editor to override any logo.
+Branding does not require Rentals at runtime.  Arial/Helvetica system fonts replace Google Fonts.

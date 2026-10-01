@@ -1,15 +1,11 @@
 # Getting Started
 
-## Prerequisites
-- A modern browser.  Chrome is recommended.  
-- The repository that contains `index.html`.  
+Choose the [recovery file](https://github.com/RamrattanN/Web-Dashboard/blob/recovery/wallpaper-and-regressions/index.html) for unreleased development, or [main](https://github.com/RamrattanN/Web-Dashboard/blob/main/index.html) for the earlier baseline.
 
-## Steps
-1. Open `index.html` by double clicking it.  You can also drag it into a Chrome window.  
-2. Set it as your home page if you prefer.  Chrome settings allow a local file as the startup page.  
-3. Click **Add link** and enter a URL, a title, and an optional description and group.  Repeat as needed.  
-4. Click the title "Dashboard" to rename the page.  Press Enter to save.  Long titles are truncated with ellipsis.  
-5. Open **Settings** to change columns per row, tile width, wallpaper, and more.  
+1. Open index.html in Chrome.  For testing, open Dashboard Test first and use Command+O on macOS.
+2. Use Add link for a URL, title, description, group and optional custom icon.
+3. Click the dashboard title to edit.  Enter saves; Escape restores the saved title.
+4. Use Settings for dashboard, layout and wallpaper.  Save applies; Close/Escape discards edits.
+5. Export a backup before importing replacement data.
 
-## Data location
-Everything is stored in your browser in localStorage.  Use Export to produce a JSON backup.  Use Import to restore.  
+No build or package installation is needed.  A static server is optional.  Storage belongs to the profile and file location/site origin; localhost does not inherit local-file data.  Copying index.html alone does not transfer saved data.

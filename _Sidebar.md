@@ -1,4 +1,5 @@
 * [Home](Home)
+* [Getting Started](Getting-Started)
 * [Settings](Settings)
 * [Tiles and Drag and Drop](Tiles-and-Drag-and-Drop)
 * [Import and Export](Import-Export)
@@ -6,6 +7,7 @@
 * [Keyboard Shortcuts](Keyboard-Shortcuts)
 * [Search Bars](Search-Bars)
 * [Wallpaper](Wallpaper)
+* [FAQ](FAQ)
 * [Troubleshooting](Troubleshooting)
 * [Release Process](Release-Process)
 * [Roadmap](Roadmap)

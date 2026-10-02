@@ -1,18 +1,19 @@
 # Roadmap
 
-The maintained backlog is [KANBAN.md](https://github.com/RamrattanN/Web-Dashboard/blob/recovery/wallpaper-and-regressions/KANBAN.md).
+The maintained board is [KANBAN.md](https://github.com/RamrattanN/Web-Dashboard/blob/main/KANBAN.md).
 
-Functional recovery is accepted for Chrome/macOS with complementary CI.  Rentals styling and Settings grouping are implemented, awaiting owner visual acceptance.
+## Delivered baseline: v1.5.1
 
-Deferred:
+Functional recovery; Rentals styling and grouped/aligned Settings; explicit All group filter; ChatGPT favicon recovery and 16px correction; Picsum daily with Change picture and retry; four-provider search with new tabs, drag/keyboard ordering and backup migration.  Owner acceptance and CI evidence are recorded separately in [Baselines](Baselines).
 
-- Export filename/destination picker, cancellation and fallback.
-- Recent activity with Show more/less, latest 10 unique URLs, scrollable card, timestamp clearing and no empty whitespace.
-- Optional Chrome history extension, permissions and standalone fallback.
+## Backlog
+
+- Export filename/destination picker, cancellation and browser fallback.
+- Recent activity: Show more/less, latest 10 unique URLs, scrollable card, timestamp clearing and no empty whitespace.
+- Optional Chrome history extension with permission handling and standalone fallback.
 - Mode-specific wallpaper controls.
-- Bing pending verified live loading.
-- Duck.ai pending verified prompt transfer; tested !ai route failed.
-- Stale group filter (F5).
+- Bing wallpaper pending verified live loading and a separately agreed integration approach.
+- Automatic stale-group filter fallback (F5).
 - Hand-edited numeric-string backup policy (F6).
 
-Backlog does not imply implementation or release.
+Duck.ai/ChatGPT/Claude search boxes are superseded, not planned current functionality.  Saved shortcut tiles remain supported.  Backlog entries do not imply implementation.

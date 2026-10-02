@@ -24,4 +24,6 @@ Attempted controls rejected file:// because they supported HTTP/HTTPS only.  Blo
 
 ## Version
 
-Check Settings for v1.5.1 and use the versioned file.  The pre-existing v1.5.0 tag belongs to unfinished feature work and is not this accepted baseline.
+Check Settings for v1.5.2 and use the versioned file.  The pre-existing v1.5.0 tag belongs to unfinished feature work and is not this accepted baseline.
+
+If Continue with these tabs is absent, open a shortcut or submit a search from the dashboard.  It is intentionally hidden when empty or cleared.  Browser history alone does not populate the standalone card.  A storage-error message means recent changes were not saved.

@@ -18,7 +18,7 @@ Their search boxes were removed at the owner's request.  DuckDuckGo is restored 
 
 **Where is recent activity?**
 
-In Backlog: an expandable latest-10 card, timestamp clearing and optional Chrome history integration.  The standalone dashboard cannot directly read Chrome history.
+Continue with these tabs is delivered in v1.5.2 beneath the tiles.  It appears after a dashboard link opening or search submission, shows three rows initially and up to ten when expanded, and hides after Clear until new activity occurs.  It does not read Chrome-wide history; that optional extension remains Backlog.  Recent data is local and excluded from backups.
 
 **Is the visual refresh accepted?**
 

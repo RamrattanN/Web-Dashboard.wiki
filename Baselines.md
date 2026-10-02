@@ -4,7 +4,7 @@
 
 The owner reported "All looks good" for the final four-provider dashboard at 9d172f1 on 2026-10-01 and requested baselining, documentation updates and publication.  This is overall acceptance, not separately reported results for every checklist item.
 
-PR #3 is merged into main at 5ab4c00f590bdc992358145684495cfa8dd87bc5.  Release-preparation commit a1df90c changes only the version label and documentation; both CI runs passed.  GitHub tag/release publication remains pending explicit confirmation after automatic approval review retained the earlier no-tag/no-release restriction.
+PR #3 is merged into main at 5ab4c00f590bdc992358145684495cfa8dd87bc5.  Release-preparation commit a1df90c changes only the version label and documentation; both CI runs passed.  The owner explicitly confirmed tagging and release on 2026-10-02.  [GitHub Release v1.5.1](https://github.com/RamrattanN/Web-Dashboard/releases/tag/v1.5.1) is public, with the tag at 901807ffe49504b8882d60a8d80c93fcfeccdae2.  Main CI passed at that target.  Later documentation updates do not move the tag.
 
 ## Evidence history
 

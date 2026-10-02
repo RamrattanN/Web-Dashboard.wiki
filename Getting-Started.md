@@ -1,6 +1,6 @@
 # Getting Started
 
-Use the accepted [v1.5.1 index.html](https://github.com/RamrattanN/Web-Dashboard/blob/v1.5.1/index.html).  The Settings version is v1.5.1.  [GitHub Release v1.5.1](https://github.com/RamrattanN/Web-Dashboard/releases/tag/v1.5.1) is published.  Alternatively download its Source code ZIP, extract it and open index.html.
+Use the accepted [v1.5.2 index.html](https://github.com/RamrattanN/Web-Dashboard/blob/v1.5.2/index.html).  The Settings version is v1.5.2.  [GitHub Release v1.5.2](https://github.com/RamrattanN/Web-Dashboard/releases/tag/v1.5.2) is published.  Alternatively download its Source code ZIP, extract it and open index.html.
 
 1. Open index.html in Chrome.  For testing, use the Dashboard Test profile and Command+O on macOS.
 2. Use Add link for a URL, title, description, group and optional icon.
@@ -11,3 +11,5 @@ Use the accepted [v1.5.1 index.html](https://github.com/RamrattanN/Web-Dashboard
 7. Export before importing replacement data.
 
 No build or package installation is needed.  A static server is optional.  Storage belongs to the browser profile and file location/site origin; localhost does not inherit local-file data.  Copying index.html alone does not transfer saved data.
+
+Open a tile or submit a search to reveal Continue with these tabs beneath the tiles.  Show more expands from three rows to up to ten unique recent URLs.  Clear hides the card across reloads until new activity occurs.  This records dashboard actions, not Chrome history.

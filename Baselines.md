@@ -1,21 +1,27 @@
 # Baselines
 
-Updated 2026-10-01.
+## Accepted v1.5.1 baseline
 
-Main remains v1.4.7 at b08b98b.  The unfinished feature branch's v1.5.0 tag is not a verified release baseline.
+The owner reported "All looks good" for the final four-provider dashboard at 9d172f1 on 2026-10-01 and requested baselining, documentation updates and publication.  This is overall acceptance, not separately reported results for every checklist item.
 
-## Functional acceptance
+PR #3 is merged into main at 5ab4c00f590bdc992358145684495cfa8dd87bc5.  Release-preparation commit a1df90c changes only the version label and documentation; both CI runs passed.  GitHub tag/release publication remains pending explicit confirmation after automatic approval review retained the earlier no-tag/no-release restriction.
 
-At 443a334, the owner passed normal Chrome/macOS local-file checks for ordering, Work-group persistence, lock/opening, wallpaper switching/reload, Escape cancellation, real static-wallpaper failure and disabled Bing selection.
+## Evidence history
 
-Complementary Linux Chromium CI ran 28 tests: 27 passed, 1 skipped.  The separate Bing step confirmed CORS fallback, not live image success.  The acceptance record was committed in 22a718f.
+| Area | Accepted application commit | Evidence |
+| --- | --- | --- |
+| Functional recovery | 443a334 | Owner Chrome/macOS local-file checks and Linux Chromium CI |
+| Rentals visual refresh and All filter | 327ff8c | Owner seven-check acceptance and CI |
+| ChatGPT icon | 0c22c32 | Owner Refresh icon and reload check; CI |
+| Picsum daily | fd8b37e | Owner five dashboard checks; mocked CI |
+| Paired-field alignment | 814a2cd | Overall owner visual confirmation; CI |
+| Six-provider search | a9c8bb9 | Owner reported everything worked; interaction design superseded at owner request |
+| Final four-provider section | 9d172f1 | Overall owner acceptance; CI 69 passed, 1 skipped |
 
-The Chrome version was not recorded.  Sidebar attempts were blocked and supply no evidence.  Safari, Windows and real touch devices are unverified.  Quota and overlapping-pointer checks used simulated conditions.
+The 16px favicon correction is CI verified using decodable fixtures and was not separately checked by the owner.  Picsum date rollover is fixed-clock CI only.  Live Bing diagnostic success means fallback remained after CORS failure, not that a Bing image loaded.
 
-## Visual refresh
+The Chrome version was not recorded.  Blocked sidebar attempts supply no evidence.  Safari, Windows and real touch devices remain unverified; quota and overlapping-pointer checks used simulated conditions.
 
-Rentals styling is implemented; owner visual acceptance is pending.  Earlier functional acceptance does not establish acceptance of later styling.
+The pre-existing v1.5.0 tag points to unfinished feature work, not this accepted baseline, and is preserved.
 
-Final visual commit: a89505439f34751107aa177313d70c3c55abcb21.  Claude reports both final CI runs passed with 42 tests passed and 1 skipped: [pull request](https://github.com/RamrattanN/Web-Dashboard/actions/runs/36904239954), [push](https://github.com/RamrattanN/Web-Dashboard/actions/runs/36904232622).  Separate live Bing testing passed fallback only.
-
-[BASELINE.md](https://github.com/RamrattanN/Web-Dashboard/blob/recovery/wallpaper-and-regressions/BASELINE.md) holds detailed evidence and limits.  [DESIGN_BASELINE.md](https://github.com/RamrattanN/Web-Dashboard/blob/recovery/wallpaper-and-regressions/DESIGN_BASELINE.md) is the specification.  PR #3 remains unmerged and unreleased.
+[BASELINE.md](https://github.com/RamrattanN/Web-Dashboard/blob/main/BASELINE.md) contains full history and verification limits.  [DESIGN_BASELINE.md](https://github.com/RamrattanN/Web-Dashboard/blob/main/DESIGN_BASELINE.md) contains the pinned visual specification.

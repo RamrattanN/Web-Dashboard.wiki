@@ -1,6 +1,6 @@
 # Settings
 
-These instructions describe the v1.5.1 baseline.
+These instructions describe the v1.5.2 baseline.
 
 Controls are grouped into Dashboard, Layout and Wallpaper.  Paired controls align even when a label wraps; fields stack on narrow screens.  Close and Save remain visible while the dialog body scrolls.
 

@@ -1,6 +1,6 @@
 # Getting Started
 
-Use the accepted [main index.html](https://github.com/RamrattanN/Web-Dashboard/blob/main/index.html).  The Settings version is v1.5.1.  GitHub tag/release publication is pending explicit confirmation.
+Use the accepted [v1.5.1 index.html](https://github.com/RamrattanN/Web-Dashboard/blob/v1.5.1/index.html).  The Settings version is v1.5.1.  [GitHub Release v1.5.1](https://github.com/RamrattanN/Web-Dashboard/releases/tag/v1.5.1) is published.  Alternatively download its Source code ZIP, extract it and open index.html.
 
 1. Open index.html in Chrome.  For testing, use the Dashboard Test profile and Command+O on macOS.
 2. Use Add link for a URL, title, description, group and optional icon.

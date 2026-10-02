@@ -1,21 +1,21 @@
-# WebDashboard
+# WebDashboard - v1.5.1 baseline
 
-A single-file browser dashboard for saved sites, groups, search and wallpaper.  Saved data stays in browser storage; favicons, searches and remote images can make network requests.
+A single-file browser dashboard for saved sites, groups, search and wallpaper.  Saved data stays in browser storage; favicons, searches and online images can make network requests.
 
-## Status - 2026-10-01
+## Current status
 
-Main remains the earlier v1.4.7 baseline.  The unreleased recovery and Rentals visual refresh are on [draft PR #3](https://github.com/RamrattanN/Web-Dashboard/pull/3), not merged or released.
-
-Functional acceptance is complete for normal Chrome on macOS at `443a334`, using the local file dashboard with complementary Linux Chromium CI.  The visual refresh is implemented; owner visual acceptance is pending.  Safari, Windows and real touch devices remain unverified.
+[PR #3](https://github.com/RamrattanN/Web-Dashboard/pull/3) is merged into main at 5ab4c00.  The owner accepted the final four-provider dashboard at 9d172f1 on 2026-10-01.  Release-preparation CI passed on a1df90c.  GitHub tag/release publication awaits explicit confirmation; no v1.5.1 release exists yet.
 
 ## Start
 
-Download the [recovery index.html](https://github.com/RamrattanN/Web-Dashboard/blob/recovery/wallpaper-and-regressions/index.html) for the unreleased work, or [main index.html](https://github.com/RamrattanN/Web-Dashboard/blob/main/index.html) for the earlier baseline.  No release ZIP is published.  Open the file in Chrome; no build or package installation is needed.  Test in a separate profile.
+Download [main index.html](https://github.com/RamrattanN/Web-Dashboard/blob/main/index.html) and open it in Chrome.  No build or package installation is needed.  Export a backup before changing file locations or replacing data.
 
-Features include saved links and groups, drag ordering, layout lock, Google/Bing/DuckDuckGo/Perplexity search, wallpaper and JSON backup.  The refresh uses system fonts and embedded branding, without Google Fonts or a runtime dependency on Rentals.
+Features include saved links and groups, tile drag ordering and layout lock, explicit All filtering, Google/Bing/DuckDuckGo/Perplexity searches in new tabs, reorderable provider boxes, Picsum daily wallpaper, local/static wallpapers and JSON backups.  Rentals styling uses system fonts and embedded branding.
 
-Bing daily is disabled.  Duck.ai, recent activity and destination selection are deferred.
+Bing wallpaper remains disabled.  Recent activity, export destination selection and F5/F6 follow-ups remain in Backlog.  Duck.ai, ChatGPT and Claude search boxes were removed at the owner's request; saved shortcut tiles remain.
 
-See [Getting Started](Getting-Started), [Settings](Settings), [Wallpaper](Wallpaper), [Import and Export](Import-Export), [Baselines](Baselines) and [Roadmap](Roadmap).
+Accepted platform: normal Chrome on macOS, with complementary Linux Chromium CI.  Safari, Windows and real touch devices remain unverified.
+
+See [Getting Started](Getting-Started), [Settings](Settings), [Search Bars](Search-Bars), [Wallpaper](Wallpaper), [Baselines](Baselines) and [Roadmap](Roadmap).
 
 Author: Nilesh Ramrattan.  Solution concept and implementation assisted by ChatGPT (OpenAI).

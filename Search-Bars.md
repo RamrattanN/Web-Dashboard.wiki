@@ -13,3 +13,5 @@ Settings > Show DuckDuckGo and Perplexity hides or shows those two providers.  G
 The owner reported that the six-provider version worked but disliked its manual-paste interaction design.  That design was superseded at the owner's request.  ChatGPT and Claude provider boxes were removed; saved shortcut tiles were not removed.  The owner accepted the final four-provider section at 9d172f1.
 
 Voice input depends on browser support and permission.  Image actions are provider-specific.  Searches contact providers; microphone/image actions have not been separately accepted across browsers.
+
+Submitted searches are recorded in the standalone Continue with these tabs card.  Records describe dashboard actions, not confirmed destination loads; a search may be recorded even if the browser blocks its new tab.  Chrome-wide history is not accessed.

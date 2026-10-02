@@ -11,3 +11,5 @@ Older backups remain supported.  Six-provider orders map Duck.ai to DuckDuckGo a
 Keep backups private when they contain personal URLs or embedded images.  Use export/import between profiles, machines, file locations and served origins.  Copying index.html alone does not transfer saved data.
 
 Hand-edited numeric settings represented as strings may be rejected.  Dashboard-generated backups remain compatible; numeric-string policy is a follow-up.
+
+Recent activity and its clearing cutoff are deliberately excluded from backups.  Importing an older backup cannot restore cleared activity or undo Clear.  Copying files or using export/import does not transfer recent activity between profiles or machines.

@@ -2,9 +2,9 @@
 
 ## Current delivery
 
-PR #3 is merged into main at 5ab4c00 after owner acceptance and passing release-preparation CI.  The application version is v1.5.1.  No v1.5.1 GitHub tag/release has been published yet: automatic approval review retained the earlier no-tag/no-release restriction and requires explicit confirmation for publication.
+PR #3 is merged into main at 5ab4c00 after owner acceptance and passing release-preparation CI.  The application version is v1.5.1.  [GitHub Release v1.5.1](https://github.com/RamrattanN/Web-Dashboard/releases/tag/v1.5.1) was published on 2026-10-02 after explicit owner confirmation.  The tag points to 901807ffe49504b8882d60a8d80c93fcfeccdae2, whose main CI passed.  Source ZIP and tar.gz archives are available.
 
-The accepted file is available from [main](https://github.com/RamrattanN/Web-Dashboard/blob/main/index.html).  The earlier v1.5.0 tag belongs to unfinished feature work and must not be moved or treated as this baseline.
+The accepted file is available from the [versioned baseline](https://github.com/RamrattanN/Web-Dashboard/blob/v1.5.1/index.html).  The earlier v1.5.0 tag belongs to unfinished feature work and must not be moved or treated as this baseline.
 
 ## Publication procedure
 

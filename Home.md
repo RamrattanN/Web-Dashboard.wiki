@@ -2,6 +2,12 @@
 
 A single-file browser dashboard for saved sites, groups, search and wallpaper.  Saved data stays in browser storage; favicons, searches and online images can make network requests.
 
+## Preview
+
+![WebDashboard v1.5.2 with four search providers, shortcut tiles and the expanded Continue with these tabs card](https://raw.githubusercontent.com/RamrattanN/Web-Dashboard/750d5ca037d6059944ff0697aca0c1e90893bf65/docs/images/web-dashboard-v1.5.2.png)
+
+Owner screenshot from Chrome on macOS, 2026-10-02.  The expanded card shows links opened from the dashboard; it does not access Chrome browsing history.  Wallpaper, title, provider order and shortcuts are customizable.
+
 ## Current status
 
 [PR #6](https://github.com/RamrattanN/Web-Dashboard/pull/6) is merged.  The owner accepted the standalone recent-links card at 9888d53 in Chrome 154.0.8037.59 (Official Build) (x86_64), macOS, Dashboard Test profile, file://.  [GitHub Release v1.5.2](https://github.com/RamrattanN/Web-Dashboard/releases/tag/v1.5.2) was published on 2026-10-02 at a12c46a309f2edfa5e40650509012618bc4716b7 after passing main CI (37058155538).

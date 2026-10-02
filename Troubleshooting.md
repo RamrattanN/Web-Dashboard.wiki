@@ -2,13 +2,17 @@
 
 ## Missing tiles
 
-Check group and tile limit.  A stale filter naming a nonexistent group can cause an empty grid; this is in Backlog.  Check Default group filter in Settings and choose All if appropriate.
+Check the selected group and tile limit.  Click All to clear a filter, including one naming a group that no longer exists.  Automatic stale-filter fallback remains in Backlog.
 
 Export before troubleshooting where possible.  Do not clear browser storage first.  Confirm the file/version, reload and inspect errors.  Import a valid backup if restoration is needed.
 
 ## Wallpaper
 
-Bing is disabled due to CORS.  Unsplash may fail.  Use a reachable static image or smaller local image.  See [Wallpaper](Wallpaper).  Do not disable browser security.
+For a failed Picsum request, keep the page open and use Try again after restoring connectivity.  A fresh offline reload shows the solid colour because no offline photo copy is stored.  Bing wallpaper is disabled due to CORS; Unsplash may fail.  Use a reachable static URL or a smaller local image.  Do not disable browser security.
+
+## Icons
+
+Use Refresh icon for an incorrect cached icon.  A monogram means no source loaded.  See [Icons and Logos](Icons-and-Logos).
 
 ## Owner Mac automation
 
@@ -16,8 +20,8 @@ Earlier automated Chrome launches aborted in macOS registration before loading t
 
 ## ChatGPT sidebar
 
-Attempted controls rejected file:// because they supported HTTP/HTTPS only.  Blocked attempts provide no evidence; manual checks passed instead.  Localhost has separate storage and tests the served page.
+Attempted controls rejected file:// because they supported HTTP/HTTPS only.  Blocked attempts provide no evidence; owner manual checks passed instead.  Localhost has separate storage.
 
 ## Version
 
-Main is the earlier baseline.  [PR #3](https://github.com/RamrattanN/Web-Dashboard/pull/3) contains unreleased recovery/visual work.  Reload the intended file and check Settings.
+Check Settings for v1.5.1 and use the versioned file.  The pre-existing v1.5.0 tag belongs to unfinished feature work and is not this accepted baseline.

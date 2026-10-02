@@ -1,11 +1,13 @@
 # Import and Export
 
-Export downloads dashboard-backup.json with all links, order, groups, icons and settings, including hidden links and local image data.  Inactive wallpaper values in savedValues may contain embedded images.
+Export downloads dashboard-backup.json containing every link, including links hidden by filters or the tile limit, and settings, groups, icons and ordering.  It includes inactive wallpaper values, embedded local images, Picsum seed/date and providerOrder.
 
-Duplicate downloads may receive a browser suffix.  Destination follows browser settings.  A dashboard filename/folder picker is deferred.
+Destination and duplicate filename suffixes follow browser settings.  A dashboard filename/folder picker remains in Backlog.
 
-Import replaces links and merges supplied settings.  Validation precedes writing; invalid backups and cancelled pickers leave existing data intact.  Storage limits apply.
+Import replaces links and merges supplied settings.  Structure is validated before writing; invalid backups and cancelled pickers leave data intact.  Storage limits apply.  Export destination data before importing replacement data.
 
-Export destination data before importing.  Keep personal URLs/images private.  Use export/import between profiles, machines, file locations or served origins.
+Older backups remain supported.  Six-provider orders map Duck.ai to DuckDuckGo and remove ChatGPT/Claude provider entries without removing shortcut tiles.  Supported provider order is retained, duplicates are dropped and missing providers use defaults.
 
-Hand-edited numeric settings represented as strings may be rejected.  Dashboard-generated backups remain compatible; numeric-string handling is a follow-up.
+Keep backups private when they contain personal URLs or embedded images.  Use export/import between profiles, machines, file locations and served origins.  Copying index.html alone does not transfer saved data.
+
+Hand-edited numeric settings represented as strings may be rejected.  Dashboard-generated backups remain compatible; numeric-string policy is a follow-up.
